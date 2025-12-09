@@ -1,0 +1,32 @@
+<div class="page-container" dir="rtl">
+  <div class="container">
+
+    <div class="stats-grid">
+
+        <div class="stat-card card-active">
+            <div class="stat-info">
+                <h3>مهامي</h3>
+                <div class="num" [style.color]="getTaskColor()">
+                  {{ activeTasksCount }}
+                </div>
+            </div>
+            <div class="icon-circle">
+                <i class="fa-solid fa-file-signature"></i>
+            </div>
+        </div>
+
+        <div class="stat-card card-done">
+            <div class="stat-info">
+                <h3>ما تم إنجازه</h3>
+                <div class="num text-green">
+                    {{ doneTasksCount }}
+                </div>
+            </div>
+            <div class="icon-circle">
+                <i class="fa-solid fa-envelope-circle-check"></i>
+            </div>
+        </div>
+
+    </div>
+  </div>
+</div>
